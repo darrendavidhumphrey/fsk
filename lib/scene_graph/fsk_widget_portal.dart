@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A class representing a Flutter widget that needs to be rendered offscreen
 /// for use as a texture in a 3D scene.

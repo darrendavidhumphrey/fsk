@@ -1,5 +1,5 @@
 import 'package:vector_math/vector_math.dart' as vm;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:fsk/scene_graph/fsk_mesh.dart';
 import 'package:fsk/scene_graph/fsk_scene_object.dart';
 import 'package:fsk/scene_graph/fsk_scene_base.dart';

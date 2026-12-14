@@ -1,6 +1,6 @@
 import 'dart:ui';
 import 'package:flutter/gestures.dart';
-import 'package:flutter/material.dart' show Colors;
+import 'package:material_ui/material_ui.dart' show Colors;
 import 'package:vector_math/vector_math.dart' as vm;
 import 'package:fsk/fsk.dart';
 

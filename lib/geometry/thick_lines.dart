@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart' show Color, Colors;
+import 'package:material_ui/material_ui.dart' show Color, Colors;
 import 'package:vector_math/vector_math.dart' as vm;
 import 'polyline.dart';
 import 'edge.dart';

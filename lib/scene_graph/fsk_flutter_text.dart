@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'fsk_widget_object.dart';
 import 'fsk_text_alignment.dart';
 import '../geometry/reference_box.dart';

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart' show Colors;
+import 'package:material_ui/material_ui.dart' show Colors;
 import '../bitmap_fonts/texture_font.dart';
 import '../shaders/base_uniforms.dart';
 import '../shaders/simple_texture_shader.dart';

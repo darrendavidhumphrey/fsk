@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart' hide Matrix4;
+import 'package:material_ui/material_ui.dart' hide Matrix4;
 import 'package:flutter_gpu/gpu.dart' as gpu;
 import 'package:fsk/scene_graph/fsk_scene.dart';
 import 'package:fsk/scene_graph/fsk_scene_base.dart';

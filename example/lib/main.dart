@@ -1,7 +1,7 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:fsk/fsk.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:fsk_examples/checkerboard_scene.dart';
 import 'package:fsk_examples/positioned_title_bar.dart';
 import 'package:fsk_examples/scene_from_xml.dart';

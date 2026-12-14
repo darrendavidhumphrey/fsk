@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart' hide Matrix4;
+import 'package:material_ui/material_ui.dart' hide Matrix4;
 import 'package:fsk/fsk.dart';
 import 'package:vector_math/vector_math.dart' as vm;
 import 'pbr_model_scene.dart';

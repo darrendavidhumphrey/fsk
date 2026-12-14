@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart' hide Matrix4;
+import 'package:material_ui/material_ui.dart' hide Matrix4;
 import 'package:flutter_gpu/gpu.dart' as gpu;
 import 'package:vector_math/vector_math.dart' as vm;
 import '../fsk_singleton.dart';
